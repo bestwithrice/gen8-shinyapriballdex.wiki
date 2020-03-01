@@ -1,1 +1,4 @@
-Welcome to the gen8-shinyapriballdex wiki!
+# List of ShinyDex winners from **MoreBreedingDittos**:
+* 몬베베#8872
+* CrunchyBoi#8503
+* seahyh(IGN Yh)#0731
