@@ -1,4 +1,4 @@
-# List of ShinyDex winners from **MoreBreedingDittos**:
+# List of ShinyDex winners from **MoreBreedingDittos/Warm Waters**:
 * 몬베베 (IGN Mercy)#8872
 * CrunchyBoi (IGN Crunchy) #8503
 * seahyh(IGN Yh)#0731
